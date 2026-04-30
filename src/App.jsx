@@ -1,29 +1,23 @@
-import './App.css';
-
-function App() {
+import React from 'react';
+// Componente Button que recebe uma prop 'label'
+function Button({ label }) {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
-    </div>
-  );
+    <button>
+      {label}
+    </button>
+);
+}
+// Componente principal da aplicação
+function App() {
+return (
+  <div>
+    {/* Usando o componente Button e passando
+    diferentes valores para a prop 'label' */}
+    <Button label="Clique Aqui" />
+    <Button label="Enviar" />
+    <Button label="Cancelar" />
+</div>
+);
 }
 
 export default App;
